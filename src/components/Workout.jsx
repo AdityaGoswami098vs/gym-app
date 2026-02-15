@@ -1,0 +1,19 @@
+import React from 'react'
+import SectionWrapper from './SectionWrapper'
+import ExerciseCard from './ExerciseCard'
+
+const Workout = () => {
+    return (
+        <SectionWrapper id={"workout"} header={"Welcome to"} title={["The", "DANGER", "zone"]}>
+            <div className="flex flex-col gap-4">
+                {Workout.map((exercise, i) => {
+                    return (
+                        <ExerciseCard i={i} exercise={exercise} key={i} />
+                    )
+                })}
+            </div>
+        </SectionWrapper>
+    )
+}
+
+export default Workout
